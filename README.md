@@ -1,19 +1,38 @@
-# Abdul Haseeb — Portfolio Website
+# Abdul Haseeb: portfolio
 
-## How to run
-1. Open this folder in VS Code.
-2. Install the "Live Server" extension (if not already installed).
-3. Right-click `index.html` → "Open with Live Server".
-   (Or just double-click `index.html` to open it in your browser — no build step needed.)
+My portfolio site: seven projects, my research internship and my resume. Plain HTML, CSS and JavaScript. There is no build step and nothing to install.
 
-## Structure
-- `index.html` — all page content/sections
-- `css/style.css` — design system (colors, layout, responsive rules)
-- `js/script.js` — nav highlighting, mobile menu, terminal typing effect, contact form
+![The first screen of the site](assets/og.jpg)
 
-## To personalize further
-- Replace the "AH" text avatar in `index.html` (`<div class="avatar">`) with a real photo:
-  `<img src="assets/photo.jpg" alt="Abdul Haseeb">` and drop your photo into `assets/`.
-- Add a LinkedIn link in the sidebar socials and Contact section once you have one.
-- The contact form currently opens the visitor's email client (mailto). To make it
-  submit without leaving the page, connect it to Formspree, EmailJS, or your own backend.
+## Run it
+
+Open `index.html` in a browser, or serve the folder:
+
+```
+python -m http.server 8000
+```
+
+## Deploy it
+
+Any static host works. On Vercel, import the repository, choose the framework preset **Other** and leave the build command empty.
+
+## Change it
+
+| To change | Edit |
+|---|---|
+| A project, its numbers or links | `js/projects.js` |
+| Text in the other sections | `index.html` |
+| Colours, layout, phone layout | `css/style.css` |
+| Scroll effects and the "Ask" box | `js/main.js` |
+| Screenshots, photo, resume | `assets/` |
+
+The preview image in `index.html` (`og:image`) uses a full address. Change it if the site moves.
+
+## Good to know
+
+- The "Ask" box is a small keyword matcher that runs in the browser. It is not an AI model and sends nothing anywhere.
+- Every project number comes from that project's own repository, such as its tests or evaluation results.
+- The MCP Guard, HirePilot and Pharmora screenshots show demo data.
+- With "reduce motion" turned on in the system settings, the scroll effects are off and the sections are laid out plainly.
+- Checked in Edge at widths from 360 to 1366 px. Not checked in Safari or Firefox.
+- The font loads from Google Fonts. Without it, the site uses a system font.
